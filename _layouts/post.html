@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}" dir="{% if page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }} | A History of Wonder</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #f3ead9;
+      --ink: #29231d;
+      --brown: #74543b;
+      --muted: #897b68;
+      --line: #c9b99f;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 15px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+    }
+
+    nav {
+      text-align: center;
+      padding: 16px;
+      border-bottom: 3px double var(--line);
+    }
+
+    nav a {
+      color: var(--brown);
+      text-decoration: none;
+      font-size: 19px;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 55px auto;
+      padding: 0 22px;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 17px;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 43px;
+      font-weight: 400;
+      text-align: center;
+      margin: 18px 0 30px;
+    }
+
+    .cover {
+      width: 100%;
+      max-height: 430px;
+      object-fit: cover;
+      margin-bottom: 30px;
+    }
+
+    .article-content {
+      font-size: 22px;
+      line-height: 1.8;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    [dir="rtl"] .article-content {
+      text-align: right;
+      line-height: 2;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 32px; }
+      main { margin: 35px auto; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">A History of Wonder</div>
+  </header>
+
+  <nav>
+    <a href="{{ '/' | relative_url }}">← Back to Journal</a>
+  </nav>
+
+  <main>
+    <div class="date">
+      {{ page.date | date: "%B %d, %Y" }}
+    </div>
+
+    <h1>{{ page.title }}</h1>
+
+    {% if page.image %}
+      <img class="cover" src="{{ page.image | relative_url }}" alt="{{ page.title }}">
+    {% endif %}
+
+    <article class="article-content">
+      {{ content }}
+    </article>
+  </main>
+
+  <footer>
+    A History of Wonder · Est. 2026
+  </footer>
+
+</body>
+</html>
