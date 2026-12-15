@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A History of Wonder</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f3ead9;
+  color: #29231d;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+header {
+  padding: 22px 8%;
+  border-bottom: 1px solid #c8b69e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: #654b38;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 18px;
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: #e9dcc6;
+  border-bottom: 1px solid #c8b69e;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 13px;
+  color: #89745e;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 8vw, 78px);
+  font-weight: 400;
+  margin: 25px 0;
+}
+
+.hero p {
+  font-size: 22px;
+  color: #654b38;
+  font-style: italic;
+}
+
+.ornament {
+  margin-top: 30px;
+  color: #654b38;
+  letter-spacing: 10px;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.intro {
+  text-align: center;
+  font-size: 20px;
+  color: #89745e;
+  margin-bottom: 45px;
+}
+
+.articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+article {
+  border: 1px solid #c8b69e;
+  padding: 25px;
+  background: #f7f0e5;
+}
+
+.number {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #89745e;
+}
+
+article h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin: 18px 0 12px;
+}
+
+article p {
+  font-size: 19px;
+  line-height: 1.5;
+  color: #654b38;
+}
+
+.about {
+  margin-top: 75px;
+  padding: 40px;
+  background: #e9dcc6;
+  text-align: center;
+}
+
+.about p {
+  max-width: 650px;
+  margin: 20px auto 0;
+  font-size: 21px;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #c8b69e;
+  color: #89745e;
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 0 9px;
+  }
+  .about {
+    padding: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">A HISTORY OF WONDER</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#articles">Journal</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="eyebrow">An Independent Intellectual Journal</div>
+  <h1>A History of Wonder</h1>
+  <p>For the curious minds, and the endless questions.</p>
+  <div class="ornament">✦ ❧ ✦</div>
+</section>
+
+<main>
+  <section id="articles">
+    <h2 class="section-title">The Journal</h2>
+    <p class="intro">Explorations of knowledge, history and the natural world.</p>
+
+    <div class="articles">
+      <article>
+        <div class="number">01 — HISTORY OF SCIENCE</div>
+        <h3>The Birth of Modern Science</h3>
+        <p>How did humanity begin to understand the universe through observation and reason?</p>
+      </article>
+
+      <article>
+        <div class="number">02 — PHILOSOPHY</div>
+        <h3>The Art of Wondering</h3>
+        <p>On curiosity, knowledge, and the timeless human desire to understand.</p>
+      </article>
+
+      <article>
+        <div class="number">03 — NATURAL SCIENCES</div>
+        <h3>Secrets of the Natural World</h3>
+        <p>A journey through the remarkable discoveries of biology and nature.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About This Journal</h2>
+    <p>
+      A History of Wonder is an independent journal dedicated
+      to the exploration of science, history, philosophy and
+      every question that makes us wonder.
+      <br><br>
+      Because every great discovery begins with a question.
+    </p>
+  </section>
+</main>
+
+<footer>
+  A HISTORY OF WONDER · EST. 2026
+  <br>
+  Made for the love of knowledge.
+</footer>
+
+</body>
+</html>
