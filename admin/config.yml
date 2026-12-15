@@ -36,7 +36,7 @@ collections:
         options:
           - label: English
             value: en
-          - label: فارسی
+          - label: Persian
             value: fa
 
       - name: image
