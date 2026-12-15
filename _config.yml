@@ -1,0 +1,4 @@
+title: A History of Wonder
+description: An academic journal of science, history and wonder.
+markdown: kramdown
+permalink: /journal/:year/:month/:day/:title/
