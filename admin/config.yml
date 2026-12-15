@@ -1,9 +1,12 @@
 A-History-of-Wonder/
+│
+├── _layouts/
+│   └── post.html
+│
 ├── admin/
 │   ├── index.html
 │   └── config.yml
-├── _layouts/
-│   └── post.html
+│
 ├── _config.yml
 ├── journal.html
 └── index.html
