@@ -1,0 +1,142 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Journal | A History of Wonder</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      background: #f3ead9;
+      color: #29231d;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    header {
+      text-align: center;
+      padding: 35px 15px;
+      border-bottom: 3px double #c9b99f;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+      font-size: 38px;
+    }
+
+    header a {
+      color: #74543b;
+      text-decoration: none;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 50px auto;
+      padding: 0 22px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .intro h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 34px;
+      font-weight: 400;
+    }
+
+    .article {
+      border-top: 1px solid #c9b99f;
+      padding: 25px 0;
+    }
+
+    .article h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 27px;
+      font-weight: 400;
+      margin: 10px 0;
+    }
+
+    .article h3 a {
+      color: #74543b;
+      text-decoration: none;
+    }
+
+    .date {
+      color: #897b68;
+      font-size: 16px;
+    }
+
+    .excerpt {
+      font-size: 21px;
+      line-height: 1.6;
+    }
+
+    .read {
+      color: #74543b;
+      font-size: 19px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #29231d;
+      color: #f3ead9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1><a href="{{ '/' | relative_url }}">A History of Wonder</a></h1>
+    <p>Science · History · Philosophy · Literature</p>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h2>The Journal</h2>
+      <p>Studies, reflections and intellectual explorations</p>
+    </div>
+
+    {% for post in site.posts %}
+      <article class="article" dir="auto">
+        <div class="date">
+          {{ post.date | date: "%B %d, %Y" }}
+        </div>
+
+        <h3>
+          <a href="{{ post.url | relative_url }}">
+            {{ post.title }}
+          </a>
+        </h3>
+
+        <p class="excerpt">
+          {{ post.excerpt | strip_html | truncate: 180 }}
+        </p>
+
+        <a class="read" href="{{ post.url | relative_url }}">
+          Read the article →
+        </a>
+      </article>
+    {% else %}
+      <p style="text-align:center; font-size:21px;">
+        The first pages of this journal are yet to be written.
+      </p>
+    {% endfor %}
+
+  </main>
+
+  <footer>
+    A History of Wonder · Est. 2026
+  </footer>
+
+</body>
+</html>
