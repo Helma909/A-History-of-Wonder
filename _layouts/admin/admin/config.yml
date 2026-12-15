@@ -1,0 +1,54 @@
+backend:
+  name: github
+  repo: Helma909/A-History-of-Wonder
+  branch: main
+
+media_folder: assets/images
+public_folder: /assets/images
+
+collections:
+  - name: posts
+    label: Journal Articles
+    label_singular: Article
+    folder: _posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    fields:
+      - label: Layout
+        name: layout
+        widget: hidden
+        default: post
+
+      - label: Title
+        name: title
+        widget: string
+
+      - label: Date
+        name: date
+        widget: datetime
+        type: date
+
+      - label: Language
+        name: lang
+        widget: select
+        options:
+          - label: English
+            value: en
+          - label: فارسی
+            value: fa
+
+      - label: Cover Image
+        name: image
+        widget: image
+        required: false
+
+      - label: Summary
+        name: excerpt
+        widget: text
+        required: false
+
+      - label: Article
+        name: body
+        widget: richtext
